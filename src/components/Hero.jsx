@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { fadeUp, stagger } from '../utils/animations'
-import photo from '../assets/neelam.png'
+import photo from '../assets/neelam.jpg'
 
 export default function Hero({ dark }) {
   return (
@@ -100,7 +100,7 @@ export default function Hero({ dark }) {
               and set src={photo}
             */}
             <img
-              src="src/assets/neelam.png"
+              src="src/assets/neelam.jpg"
               alt="Neelam G"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
               onError={(e) => {
