@@ -30,7 +30,7 @@ export default function Navbar({ dark, toggleDark }) {
         style={{ fontFamily: 'DM Serif Display, serif' }}
         className={`text-xl tracking-tight ${dark ? 'text-white' : 'text-gray-900'}`}
       >
-        Neelam G<span className="text-pink-500">.</span>
+        Tapasvi <span className="text-pink-500">.</span>
       </span>
 
       {/* Links + Toggle */}
